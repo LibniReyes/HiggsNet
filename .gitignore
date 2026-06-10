@@ -1,0 +1,5 @@
+# Ignorar carpeta de checkpoints de Jupyter
+.ipynb_checkpoints/
+
+# Ignorar archivo HIGGS (cualquier extensión)
+HIGGS*
